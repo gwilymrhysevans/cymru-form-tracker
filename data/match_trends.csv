@@ -59,6 +59,16 @@ Regan Poole,2026-11-07,Stoke City,home,90.0,6.14,played,0.0,0.0
 Regan Poole,2026-11-03,Swansea City,home,90.0,7.27,played,0.0,0.0
 Regan Poole,2026-10-31,Burnley,away,90.0,7.43,played,0.0,0.0
 Regan Poole,2026-10-24,Millwall,home,90.0,7.6,played,0.0,0.0
+Sorba Thomas,2026-12-14,Tottenham Hotspur,home,69.0,6.56,played,0.0,0.0
+Sorba Thomas,2026-12-05,AFC Bournemouth,away,71.0,7.09,played,0.0,0.0
+Sorba Thomas,2026-12-02,Nottingham Forest,home,90.0,6.86,played,0.0,0.0
+Sorba Thomas,2026-11-29,Crystal Palace,away,77.0,7.43,played,1.0,0.0
+Sorba Thomas,2026-11-22,Brighton & Hove Albion,home,45.0,6.56,played,0.0,0.0
+Sorba Thomas,2026-11-07,Arsenal,away,0,,unused_substitute,,
+Sorba Thomas,2026-10-31,Ipswich Town,home,0,,not_selected,,
+Sorba Thomas,2026-10-25,Brentford,home,0,,unused_substitute,,
+Sorba Thomas,2026-10-17,Fulham,away,68.0,6.1,played,0.0,0.0
+Sorba Thomas,2026-10-11,Everton,home,86.0,7.56,played,0.0,1.0
 Ben Cabango,2026-12-12,Charlton Athletic,away,90.0,6.91,played,0.0,0.0
 Ben Cabango,2026-12-08,Bolton Wanderers,home,90.0,7.19,played,0.0,0.0
 Ben Cabango,2026-12-05,Bristol City,away,90.0,6.51,played,0.0,0.0
@@ -99,16 +109,6 @@ Ashley Phillips,2026-11-07,Watford,away,90.0,7.32,played,0.0,0.0
 Ashley Phillips,2026-11-04,Wrexham,away,90.0,6.13,played,0.0,0.0
 Ashley Phillips,2026-10-31,Charlton Athletic,home,90.0,7.74,played,0.0,0.0
 Ashley Phillips,2026-10-23,Bolton Wanderers,away,90.0,6.78,played,0.0,0.0
-Sorba Thomas,2026-12-05,AFC Bournemouth,away,71.0,7.09,played,0.0,0.0
-Sorba Thomas,2026-12-02,Nottingham Forest,home,90.0,6.86,played,0.0,0.0
-Sorba Thomas,2026-11-29,Crystal Palace,away,77.0,7.43,played,1.0,0.0
-Sorba Thomas,2026-11-22,Brighton & Hove Albion,home,45.0,6.56,played,0.0,0.0
-Sorba Thomas,2026-11-07,Arsenal,away,0,,unused_substitute,,
-Sorba Thomas,2026-10-31,Ipswich Town,home,0,,not_selected,,
-Sorba Thomas,2026-10-25,Brentford,home,0,,unused_substitute,,
-Sorba Thomas,2026-10-17,Fulham,away,68.0,6.1,played,0.0,0.0
-Sorba Thomas,2026-10-11,Everton,home,86.0,7.56,played,0.0,1.0
-Sorba Thomas,2026-09-19,Newcastle United,away,63.0,5.14,played,0.0,0.0
 Josh Sheehan,2026-12-11,Wrexham,home,90,6.63,estimated_minutes,0.0,0.0
 Josh Sheehan,2026-12-08,Swansea City,away,0,,not_selected,,
 Josh Sheehan,2026-12-05,Blackburn Rovers,home,90.0,6.88,played,0.0,0.0
@@ -119,16 +119,6 @@ Josh Sheehan,2026-11-06,Derby County,away,90.0,7.18,played,0.0,0.0
 Josh Sheehan,2026-11-03,Charlton Athletic,away,74.0,6.55,played,0.0,0.0
 Josh Sheehan,2026-10-31,Bristol City,home,90.0,7.85,played,1.0,0.0
 Josh Sheehan,2026-10-23,Middlesbrough,home,90.0,6.14,played,0.0,0.0
-Aaron Collins,2026-12-12,Cambridge United,home,79.0,8.61,played,1.0,1.0
-Aaron Collins,2026-12-01,Bradford City,away,90.0,7.99,played,1.0,0.0
-Aaron Collins,2026-11-28,Notts County,home,90.0,6.39,played,0.0,0.0
-Aaron Collins,2026-11-21,Mansfield Town,away,90.0,6.14,played,0.0,0.0
-Aaron Collins,2026-11-14,Burton Albion,home,0,,not_selected,,
-Aaron Collins,2026-10-31,Doncaster Rovers,home,79.0,9.88,played,4.0,0.0
-Aaron Collins,2026-10-27,Bromley,home,90.0,9.34,played,2.0,1.0
-Aaron Collins,2026-10-24,Stevenage,away,89.0,8.0,played,0.0,1.0
-Aaron Collins,2026-10-20,Blackpool,away,90.0,6.13,played,0.0,0.0
-Aaron Collins,2026-10-17,Luton Town,home,89.0,8.47,played,1.0,0.0
 Joe Taylor,2026-12-12,Leyton Orient,home,90.0,6.73,played,0.0,0.0
 Joe Taylor,2026-12-01,Stevenage,home,90.0,6.19,played,0.0,0.0
 Joe Taylor,2026-11-26,Doncaster Rovers,away,84.0,7.61,played,1.0,0.0
@@ -149,6 +139,16 @@ Kieffer Moore,2026-11-07,Wolverhampton Wanderers,home,77.0,6.91,played,0.0,0.0
 Kieffer Moore,2026-11-04,Middlesbrough,home,90.0,8.05,played,0.0,1.0
 Kieffer Moore,2026-10-30,Sheffield United,away,90.0,6.13,played,0.0,0.0
 Kieffer Moore,2026-10-24,Blackburn Rovers,away,90.0,7.15,played,0.0,0.0
+Aaron Collins,2026-12-15,Barnsley,away,90.0,6.77,played,0.0,0.0
+Aaron Collins,2026-12-12,Cambridge United,home,79.0,8.61,played,1.0,1.0
+Aaron Collins,2026-12-01,Bradford City,away,90.0,7.99,played,1.0,0.0
+Aaron Collins,2026-11-28,Notts County,home,90.0,6.39,played,0.0,0.0
+Aaron Collins,2026-11-21,Mansfield Town,away,90.0,6.14,played,0.0,0.0
+Aaron Collins,2026-11-14,Burton Albion,home,0,,not_selected,,
+Aaron Collins,2026-10-31,Doncaster Rovers,home,79.0,9.88,played,4.0,0.0
+Aaron Collins,2026-10-27,Bromley,home,90.0,9.34,played,2.0,1.0
+Aaron Collins,2026-10-24,Stevenage,away,89.0,8.0,played,0.0,1.0
+Aaron Collins,2026-10-20,Blackpool,away,90.0,6.13,played,0.0,0.0
 Cian Ashford,2026-12-12,Southampton,home,89.0,8.71,played,0.0,1.0
 Cian Ashford,2026-12-08,West Bromwich Albion,away,90.0,7.25,played,0.0,0.0
 Cian Ashford,2026-12-05,Lincoln City,home,90.0,8.17,played,0.0,1.0
@@ -169,6 +169,7 @@ Fin Stevens,2026-10-21,Reading,away,90.0,6.65,played,0.0,0.0
 Fin Stevens,2026-10-17,Blackpool,home,90.0,7.45,played,0.0,0.0
 Fin Stevens,2026-10-10,Bradford City,away,90.0,6.74,played,0.0,0.0
 Fin Stevens,2026-10-03,Plymouth Argyle,home,90.0,6.39,played,0.0,0.0
+Vimal Yoganathan,2026-12-15,Milton Keynes Dons,home,79.0,7.69,played,0.0,1.0
 Vimal Yoganathan,2026-12-12,Peterborough United,away,90.0,7.6,played,0.0,0.0
 Vimal Yoganathan,2026-12-01,Wycombe Wanderers,home,90.0,7.04,played,0.0,0.0
 Vimal Yoganathan,2026-11-28,AFC Wimbledon,away,90.0,6.28,played,0.0,0.0
@@ -178,17 +179,6 @@ Vimal Yoganathan,2026-11-14,Wigan Athletic,away,90.0,6.48,played,0.0,0.0
 Vimal Yoganathan,2026-10-31,Oxford United,home,78.0,7.81,played,1.0,0.0
 Vimal Yoganathan,2026-10-24,Reading,away,73.0,7.68,played,1.0,0.0
 Vimal Yoganathan,2026-10-20,Luton Town,away,83.0,6.43,played,0.0,0.0
-Vimal Yoganathan,2026-10-17,Cambridge United,home,82.0,7.27,played,1.0,0.0
-Kai Andrews,2026-12-12,Blackpool,home,70.0,6.91,played,0.0,0.0
-Kai Andrews,2026-12-05,Peterborough United,away,90.0,6.46,played,0.0,0.0
-Kai Andrews,2026-12-01,Sheffield Wednesday,home,90.0,7.32,played,0.0,0.0
-Kai Andrews,2026-11-28,Luton Town,away,90.0,7.42,played,0.0,0.0
-Kai Andrews,2026-11-21,Wycombe Wanderers,home,76.0,8.2,played,0.0,1.0
-Kai Andrews,2026-11-04,Reading,home,90.0,7.18,played,0.0,0.0
-Kai Andrews,2026-10-31,Barnsley,away,90.0,6.87,played,0.0,0.0
-Kai Andrews,2026-10-27,Stockport County,home,24.0,6.35,played,0.0,0.0
-Kai Andrews,2026-10-24,Bradford City,home,90.0,6.8,played,0.0,0.0
-Kai Andrews,2026-10-20,Wigan Athletic,home,90.0,8.08,played,1.0,0.0
 Will Vaulks,2026-12-12,York City,home,90.0,8.04,played,1.0,0.0
 Will Vaulks,2026-12-05,Salford City,home,90.0,8.37,played,0.0,1.0
 Will Vaulks,2026-11-28,Bristol Rovers,away,90.0,7.27,played,0.0,0.0
@@ -249,6 +239,16 @@ Cameron Congreve,2026-10-11,Royal Antwerp,home,0,,not_selected,,
 Cameron Congreve,2026-09-20,St.Truiden,away,78.0,8.02,played,0.0,0.0
 Cameron Congreve,2026-09-12,Standard Liège,home,81.0,7.96,played,0.0,1.0
 Cameron Congreve,2026-09-05,KV Mechelen,away,89.0,8.36,played,0.0,1.0
+Kai Andrews,2026-12-15,Doncaster Rovers,away,66.0,6.42,played,0.0,0.0
+Kai Andrews,2026-12-12,Blackpool,home,70.0,6.91,played,0.0,0.0
+Kai Andrews,2026-12-05,Peterborough United,away,90.0,6.46,played,0.0,0.0
+Kai Andrews,2026-12-01,Sheffield Wednesday,home,90.0,7.32,played,0.0,0.0
+Kai Andrews,2026-11-28,Luton Town,away,90.0,7.42,played,0.0,0.0
+Kai Andrews,2026-11-21,Wycombe Wanderers,home,76.0,8.2,played,0.0,1.0
+Kai Andrews,2026-11-04,Reading,home,90.0,7.18,played,0.0,0.0
+Kai Andrews,2026-10-31,Barnsley,away,90.0,6.87,played,0.0,0.0
+Kai Andrews,2026-10-27,Stockport County,home,24.0,6.35,played,0.0,0.0
+Kai Andrews,2026-10-24,Bradford City,home,90.0,6.8,played,0.0,0.0
 Joe Low,2026-12-12,Leyton Orient,home,90.0,8.52,played,1.0,0.0
 Joe Low,2026-12-01,Stevenage,home,90.0,6.7,played,0.0,0.0
 Joe Low,2026-11-26,Doncaster Rovers,away,90.0,7.25,played,0.0,0.0
@@ -259,6 +259,7 @@ Joe Low,2026-10-24,Wigan Athletic,home,90.0,7.77,played,0.0,0.0
 Joe Low,2026-10-20,Peterborough United,home,90.0,7.47,played,0.0,0.0
 Joe Low,2026-10-17,Plymouth Argyle,away,90.0,7.84,played,0.0,0.0
 Joe Low,2026-10-10,Sheffield Wednesday,home,1.0,,played,0.0,0.0
+Harry Ashfield,2026-12-15,Notts County,home,90.0,5.73,played,0.0,0.0
 Harry Ashfield,2026-12-12,Barnsley,home,90.0,7.47,played,0.0,0.0
 Harry Ashfield,2026-12-05,Oxford United,home,90.0,7.55,played,0.0,0.0
 Harry Ashfield,2026-12-01,Leyton Orient,away,89.0,6.6,played,0.0,0.0
@@ -268,7 +269,6 @@ Harry Ashfield,2026-10-31,Luton Town,home,45.0,6.43,played,0.0,0.0
 Harry Ashfield,2026-10-24,Bromley,away,90.0,7.5,played,0.0,0.0
 Harry Ashfield,2026-10-20,Huddersfield Town,away,29.0,6.56,played,0.0,0.0
 Harry Ashfield,2026-10-17,Burton Albion,home,66.0,6.68,played,0.0,0.0
-Harry Ashfield,2026-10-10,Leicester City,away,67.0,7.27,played,0.0,0.0
 Harry Wilson,2026-12-12,Liverpool,away,78.0,6.99,played,0.0,0.0
 Harry Wilson,2026-12-05,Ipswich Town,home,14.0,6.03,played,0.0,0.0
 Harry Wilson,2026-12-02,Manchester City,away,45.0,6.02,played,0.0,0.0
@@ -289,16 +289,6 @@ Joel Cotterill,2026-10-28,Motherwell,home,23.0,6.14,played,0.0,0.0
 Joel Cotterill,2026-10-24,Rangers,away,90.0,6.52,played,0.0,0.0
 Joel Cotterill,2026-10-17,Dundee United,home,90.0,7.13,played,0.0,0.0
 Joel Cotterill,2026-10-11,Aberdeen,away,32.0,6.34,played,0.0,0.0
-Mark Harris,2026-12-12,Blackpool,home,90.0,6.53,played,0.0,0.0
-Mark Harris,2026-12-05,Peterborough United,away,75.0,6.05,played,0.0,0.0
-Mark Harris,2026-12-01,Sheffield Wednesday,home,18.0,5.96,played,0.0,0.0
-Mark Harris,2026-11-28,Luton Town,away,78.0,6.65,played,0.0,0.0
-Mark Harris,2026-11-21,Wycombe Wanderers,home,90.0,8.07,played,1.0,0.0
-Mark Harris,2026-11-04,Reading,home,79.0,7.06,played,0.0,0.0
-Mark Harris,2026-10-31,Barnsley,away,90.0,7.72,played,1.0,0.0
-Mark Harris,2026-10-27,Stockport County,home,90.0,8.29,played,1.0,0.0
-Mark Harris,2026-10-24,Bradford City,home,28.0,6.19,played,0.0,0.0
-Mark Harris,2026-10-20,Wigan Athletic,home,89.0,6.74,played,0.0,0.0
 Joel Colwill,2026-12-12,Southampton,home,75.0,7.51,played,0.0,0.0
 Joel Colwill,2026-12-08,West Bromwich Albion,away,79.0,6.85,played,0.0,0.0
 Joel Colwill,2026-12-05,Lincoln City,home,58.0,7.21,played,0.0,0.0
@@ -339,6 +329,16 @@ Will Evans,2026-10-24,Cambridge United,away,90.0,7.98,played,0.0,0.0
 Will Evans,2026-10-20,Stevenage,away,90.0,6.15,played,0.0,0.0
 Will Evans,2026-10-17,Huddersfield Town,home,90.0,6.09,played,0.0,0.0
 Will Evans,2026-10-10,AFC Wimbledon,home,90.0,6.57,played,0.0,0.0
+Mark Harris,2026-12-15,Doncaster Rovers,away,24.0,5.97,played,0.0,0.0
+Mark Harris,2026-12-12,Blackpool,home,90.0,6.53,played,0.0,0.0
+Mark Harris,2026-12-05,Peterborough United,away,75.0,6.05,played,0.0,0.0
+Mark Harris,2026-12-01,Sheffield Wednesday,home,18.0,5.96,played,0.0,0.0
+Mark Harris,2026-11-28,Luton Town,away,78.0,6.65,played,0.0,0.0
+Mark Harris,2026-11-21,Wycombe Wanderers,home,90.0,8.07,played,1.0,0.0
+Mark Harris,2026-11-04,Reading,home,79.0,7.06,played,0.0,0.0
+Mark Harris,2026-10-31,Barnsley,away,90.0,7.72,played,1.0,0.0
+Mark Harris,2026-10-27,Stockport County,home,90.0,8.29,played,1.0,0.0
+Mark Harris,2026-10-24,Bradford City,home,28.0,6.19,played,0.0,0.0
 Ryan Hedges,2026-12-12,Blackburn Rovers,away,85.0,7.86,played,0.0,0.0
 Ryan Hedges,2026-12-09,Bristol City,home,85.0,7.56,played,0.0,0.0
 Ryan Hedges,2026-12-05,Middlesbrough,away,0,,not_selected,,
@@ -489,6 +489,7 @@ Joe Rodon,2026-10-31,AFC Bournemouth,away,0,,not_selected,,
 Joe Rodon,2026-10-25,Sunderland,away,0,,not_selected,,
 Joe Rodon,2026-10-18,Manchester United,home,0,,not_selected,,
 Joe Rodon,2026-10-10,Arsenal,away,0,,not_selected,,
+Ben Davies,2026-12-14,Hull City,away,0,,not_selected,,
 Ben Davies,2026-12-06,Arsenal,home,0,,not_selected,,
 Ben Davies,2026-12-03,Fulham,home,0,,not_selected,,
 Ben Davies,2026-11-29,Sunderland,away,0,,unused_substitute,,
@@ -498,7 +499,6 @@ Ben Davies,2026-10-31,Crystal Palace,home,0,,unused_substitute,,
 Ben Davies,2026-10-24,Chelsea,away,1.0,,played,0.0,0.0
 Ben Davies,2026-10-19,Coventry City,home,21.0,7.19,played,1.0,0.0
 Ben Davies,2026-10-10,Manchester United,away,0,,unused_substitute,,
-Ben Davies,2026-09-19,Aston Villa,home,0,,not_selected,,
 Morgan Fox,2026-12-12,Luton Town,away,0,,not_selected,,
 Morgan Fox,2026-12-01,Burton Albion,away,0,,not_selected,,
 Morgan Fox,2026-11-28,Plymouth Argyle,home,0,,not_selected,,
@@ -813,16 +813,7 @@ Ryan Leak,2026-10-26,Salford City,home,71.0,5.92,played,0.0,0.0
 Ryan Leak,2026-10-20,Oldham Athletic,home,27.0,6.49,played,0.0,0.0
 Ryan Leak,2026-10-17,Swindon Town,away,45.0,6.29,played,0.0,0.0
 Ryan Leak,2026-10-10,Fleetwood Town,away,65.0,6.8,played,0.0,0.0
-Ollie Cooper,2026-12-12,Plymouth Argyle,home,0,,not_selected,,
-Ollie Cooper,2026-12-01,AFC Wimbledon,home,0,,not_selected,,
-Ollie Cooper,2026-11-28,Milton Keynes Dons,away,0,,not_selected,,
-Ollie Cooper,2026-11-21,Stevenage,home,0,,not_selected,,
-Ollie Cooper,2026-10-31,Mansfield Town,away,0,,not_selected,,
-Ollie Cooper,2026-10-24,Stockport County,home,0,,not_selected,,
-Ollie Cooper,2026-10-20,Sheffield Wednesday,home,0,,not_selected,,
-Ollie Cooper,2026-10-17,Wycombe Wanderers,away,0,,not_selected,,
-Ollie Cooper,2026-10-10,Oxford United,home,45.0,6.03,played,0.0,0.0
-Ollie Cooper,2026-09-19,Reading,away,76.0,6.43,played,0.0,0.0
+Harry Clifton,2026-12-15,Oxford United,home,0,,not_selected,,
 Harry Clifton,2026-12-12,Bromley,home,0,,not_selected,,
 Harry Clifton,2026-12-01,Reading,away,0,,not_selected,,
 Harry Clifton,2026-11-26,Huddersfield Town,home,0,,not_selected,,
@@ -832,7 +823,6 @@ Harry Clifton,2026-10-27,Luton Town,away,17.0,7.41,played,0.0,1.0
 Harry Clifton,2026-10-24,Sheffield Wednesday,home,0,,not_selected,,
 Harry Clifton,2026-10-20,Stockport County,home,14.0,5.98,played,0.0,0.0
 Harry Clifton,2026-10-17,Leicester City,away,5.0,,played,0.0,0.0
-Harry Clifton,2026-10-10,Burton Albion,home,0,,unused_substitute,,
 Tanatswa Nyakuhwa,2026-12-12,Crawley Town,away,0,,not_selected,,
 Tanatswa Nyakuhwa,2026-12-01,Walsall,home,0,,not_selected,,
 Tanatswa Nyakuhwa,2026-11-28,Port Vale,away,0,,not_selected,,
@@ -863,6 +853,16 @@ Wes Burns,2026-10-27,Wigan Athletic,home,14.0,6.45,played,0.0,0.0
 Wes Burns,2026-10-24,Luton Town,away,45.0,6.05,played,0.0,0.0
 Wes Burns,2026-10-20,Bromley,away,0,,not_selected,,
 Wes Burns,2026-10-17,Doncaster Rovers,home,0,,not_selected,,
+Ollie Cooper,2026-12-15,Peterborough United,away,0,,not_selected,,
+Ollie Cooper,2026-12-12,Plymouth Argyle,home,0,,not_selected,,
+Ollie Cooper,2026-12-01,AFC Wimbledon,home,0,,not_selected,,
+Ollie Cooper,2026-11-28,Milton Keynes Dons,away,0,,not_selected,,
+Ollie Cooper,2026-11-21,Stevenage,home,0,,not_selected,,
+Ollie Cooper,2026-10-31,Mansfield Town,away,0,,not_selected,,
+Ollie Cooper,2026-10-24,Stockport County,home,0,,not_selected,,
+Ollie Cooper,2026-10-20,Sheffield Wednesday,home,0,,not_selected,,
+Ollie Cooper,2026-10-17,Wycombe Wanderers,away,0,,not_selected,,
+Ollie Cooper,2026-10-10,Oxford United,home,45.0,6.03,played,0.0,0.0
 Chem Campbell,2026-12-12,Stockport County,home,0,,not_selected,,
 Chem Campbell,2026-12-01,Huddersfield Town,away,0,,not_selected,,
 Chem Campbell,2026-11-28,Blackpool,home,0,,not_selected,,
@@ -1003,6 +1003,7 @@ Jayden Lienou,2026-10-31,AFC Bournemouth,away,0,,not_selected,,
 Jayden Lienou,2026-10-25,Sunderland,away,0,,not_selected,,
 Jayden Lienou,2026-10-18,Manchester United,home,0,,not_selected,,
 Jayden Lienou,2026-10-10,Arsenal,away,0,,not_selected,,
+Jonathan Bland,2026-12-15,Milton Keynes Dons,home,0,,unused_substitute,,
 Jonathan Bland,2026-12-12,Peterborough United,away,0,,not_selected,,
 Jonathan Bland,2026-12-01,Wycombe Wanderers,home,0,,not_selected,,
 Jonathan Bland,2026-11-28,AFC Wimbledon,away,0,,not_selected,,
@@ -1012,7 +1013,6 @@ Jonathan Bland,2026-11-14,Wigan Athletic,away,0,,not_selected,,
 Jonathan Bland,2026-10-31,Oxford United,home,0,,not_selected,,
 Jonathan Bland,2026-10-24,Reading,away,2.0,,played,0.0,0.0
 Jonathan Bland,2026-10-20,Luton Town,away,7.0,,played,0.0,0.0
-Jonathan Bland,2026-10-17,Cambridge United,home,0,,unused_substitute,,
 Jordan Davies,2026-12-12,York City,home,1.0,,played,0.0,0.0
 Jordan Davies,2026-12-05,Salford City,home,9.0,,played,0.0,0.0
 Jordan Davies,2026-11-28,Bristol Rovers,away,0,,not_selected,,
@@ -1063,6 +1063,7 @@ Luke Harris,2026-10-31,Bromley,home,0,,not_selected,,
 Luke Harris,2026-10-27,Leicester City,away,0,,not_selected,,
 Luke Harris,2026-10-24,Huddersfield Town,away,0,,not_selected,,
 Luke Harris,2026-10-20,Oxford United,away,0,,not_selected,,
+Matthew Baker,2026-12-15,Peterborough United,away,0,,unused_substitute,,
 Matthew Baker,2026-12-12,Plymouth Argyle,home,0,,unused_substitute,,
 Matthew Baker,2026-12-01,AFC Wimbledon,home,0,,not_selected,,
 Matthew Baker,2026-11-28,Milton Keynes Dons,away,0,,not_selected,,
@@ -1072,7 +1073,6 @@ Matthew Baker,2026-10-24,Stockport County,home,0,,not_selected,,
 Matthew Baker,2026-10-20,Sheffield Wednesday,home,0,,not_selected,,
 Matthew Baker,2026-10-17,Wycombe Wanderers,away,0,,not_selected,,
 Matthew Baker,2026-10-10,Oxford United,home,0,,not_selected,,
-Matthew Baker,2026-09-19,Reading,away,0,,not_selected,,
 Matthew Turner,2026-12-12,Southampton,home,0,,not_selected,,
 Matthew Turner,2026-12-08,West Bromwich Albion,away,0,,not_selected,,
 Matthew Turner,2026-12-05,Lincoln City,home,0,,not_selected,,
